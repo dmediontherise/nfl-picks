@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "fetchedAt": "2026-11-30T21:55:10.797Z",
+  "fetchedAt": "2026-12-02T06:30:02.742Z",
   "games": [
     {
       "id": "401872656",
@@ -2844,6 +2844,22 @@
       "awayAbbr": "LV",
       "homeScore": 13,
       "awayScore": 16,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873094",
+      "week": 12,
+      "seasonType": 2,
+      "date": "2026-12-01T01:15Z",
+      "homeAbbr": "TB",
+      "awayAbbr": "CAR",
+      "homeScore": 20,
+      "awayScore": 38,
       "neutralSite": false,
       "market": {
         "spread": null,
