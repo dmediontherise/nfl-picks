@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/nfl-picks/static/css/main.ea82adb8.css",
-    "main.js": "/nfl-picks/static/js/main.8010e6ae.js",
+    "main.js": "/nfl-picks/static/js/main.d3c7e7d4.js",
     "index.html": "/nfl-picks/index.html",
     "main.ea82adb8.css.map": "/nfl-picks/static/css/main.ea82adb8.css.map",
-    "main.8010e6ae.js.map": "/nfl-picks/static/js/main.8010e6ae.js.map"
+    "main.d3c7e7d4.js.map": "/nfl-picks/static/js/main.d3c7e7d4.js.map"
   },
   "entrypoints": [
     "static/css/main.ea82adb8.css",
-    "static/js/main.8010e6ae.js"
+    "static/js/main.d3c7e7d4.js"
   ]
 }
