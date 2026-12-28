@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "fetchedAt": "2026-12-25T16:12:36.228Z",
+  "fetchedAt": "2026-12-28T19:42:41.191Z",
   "games": [
     {
       "id": "401872656",
@@ -3596,6 +3596,230 @@
       "awayAbbr": "HOU",
       "homeScore": 13,
       "awayScore": 17,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873141",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-25T18:00Z",
+      "homeAbbr": "CHI",
+      "awayAbbr": "GB",
+      "homeScore": 21,
+      "awayScore": 19,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873142",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-25T21:30Z",
+      "homeAbbr": "DEN",
+      "awayAbbr": "BUF",
+      "homeScore": 20,
+      "awayScore": 24,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873143",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-26T01:15Z",
+      "homeAbbr": "SEA",
+      "awayAbbr": "LAR",
+      "homeScore": 20,
+      "awayScore": 13,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873145",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-26T21:30Z",
+      "homeAbbr": "IND",
+      "awayAbbr": "CIN",
+      "homeScore": 23,
+      "awayScore": 41,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873147",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T01:00Z",
+      "homeAbbr": "MIN",
+      "awayAbbr": "WSH",
+      "homeScore": 10,
+      "awayScore": 17,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873144",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T18:00Z",
+      "homeAbbr": "PIT",
+      "awayAbbr": "CAR",
+      "homeScore": 6,
+      "awayScore": 16,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873146",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T18:00Z",
+      "homeAbbr": "ATL",
+      "awayAbbr": "TB",
+      "homeScore": 9,
+      "awayScore": 26,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873148",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T18:00Z",
+      "homeAbbr": "NO",
+      "awayAbbr": "ARI",
+      "homeScore": 41,
+      "awayScore": 16,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873149",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T18:00Z",
+      "homeAbbr": "BAL",
+      "awayAbbr": "CLE",
+      "homeScore": 23,
+      "awayScore": 20,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873150",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T18:00Z",
+      "homeAbbr": "MIA",
+      "awayAbbr": "LAC",
+      "homeScore": 20,
+      "awayScore": 22,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873151",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T18:00Z",
+      "homeAbbr": "NYJ",
+      "awayAbbr": "NE",
+      "homeScore": 34,
+      "awayScore": 0,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873152",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T21:05Z",
+      "homeAbbr": "LV",
+      "awayAbbr": "TEN",
+      "homeScore": 16,
+      "awayScore": 10,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873153",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-27T21:25Z",
+      "homeAbbr": "KC",
+      "awayAbbr": "SF",
+      "homeScore": 20,
+      "awayScore": 9,
+      "neutralSite": false,
+      "market": {
+        "spread": null,
+        "total": null,
+        "moneylineHome": null
+      }
+    },
+    {
+      "id": "401873154",
+      "week": 16,
+      "seasonType": 2,
+      "date": "2026-12-28T01:20Z",
+      "homeAbbr": "DAL",
+      "awayAbbr": "JAX",
+      "homeScore": 24,
+      "awayScore": 30,
       "neutralSite": false,
       "market": {
         "spread": null,
